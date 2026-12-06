@@ -19,8 +19,6 @@
 
 Every JSON file in this repository uses `"resolver": { "type": "none" }` and imports directly into **Tuner's Home screen** (`static_streams`) with zero external backend server, API key, or login required.
 
-> **Want to build your own custom Remote Addon?** Check the open-source [tuner-extension-template](https://github.com/yusriltakeuchi/tuner-extension-template) starter kit.
-
 ---
 
 ## Quick Start
