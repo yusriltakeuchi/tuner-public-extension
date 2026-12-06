@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "org.tunerpublic.science-and-education",
+  "name": "Science, Space & Documentary TV",
+  "description": "Public space agencies, science documentaries, tech news, and educational television feeds.",
+  "maintainer": "community",
+  "updated_at": "2026-12-06T08:55:00Z",
+  "resolver": {
+    "type": "none"
+  },
+  "streams": [
+    {
+      "id": "nasa-ntv1-public",
+      "title": "NASA TV Public",
+      "stream_url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=nasa.gov&sz=128",
+      "category": "Space & Astronomy"
+    },
+    {
+      "id": "nasa-ntv2-media",
+      "title": "NASA Media Channel",
+      "stream_url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=nasa.gov&sz=128",
+      "category": "Space & Astronomy"
+    },
+    {
+      "id": "bfm-tech-and-co",
+      "title": "BFM Tech & Co",
+      "stream_url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=bfmtv.com&sz=128",
+      "category": "Technology & Science"
+    },
+    {
+      "id": "inwonder-science-hd",
+      "title": "InWonder Science",
+      "stream_url": "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png",
+      "category": "Science & Documentary"
+    },
+    {
+      "id": "adventure-earth-hd",
+      "title": "Adventure Earth",
+      "stream_url": "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
+      "category": "Nature & Documentary"
+    },
+    {
+      "id": "ard-alpha-education",
+      "title": "ARD-alpha Education",
+      "stream_url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=br.de&sz=128",
+      "category": "Education"
+    }
+  ]
+}

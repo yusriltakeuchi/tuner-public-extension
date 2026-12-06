@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "org.tunerpublic.indonesia-tv",
+  "name": "Indonesia Live TV & News",
+  "description": "Free-to-air Indonesian national broadcasts, business news, and lifestyle television streams.",
+  "maintainer": "community",
+  "updated_at": "2026-12-06T08:55:00Z",
+  "resolver": {
+    "type": "none"
+  },
+  "streams": [
+    {
+      "id": "tvri-nasional-hd",
+      "title": "TVRI Nasional",
+      "stream_url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=tvri.go.id&sz=128",
+      "category": "National TV"
+    },
+    {
+      "id": "cnn-indonesia-live",
+      "title": "CNN Indonesia",
+      "stream_url": "https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=cnnindonesia.com&sz=128",
+      "category": "Indonesian News",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "cnbc-indonesia-live",
+      "title": "CNBC Indonesia",
+      "stream_url": "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=cnbcindonesia.com&sz=128",
+      "category": "Business & Finance",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "metro-tv-indonesia-live",
+      "title": "Metro TV Indonesia",
+      "stream_url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=metrotvnews.com&sz=128",
+      "category": "Indonesian News"
+    },
+    {
+      "id": "trans-tv-hd-live",
+      "title": "Trans TV",
+      "stream_url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=transtv.co.id&sz=128",
+      "category": "General & Entertainment"
+    },
+    {
+      "id": "trans7-hd-live",
+      "title": "Trans7",
+      "stream_url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=trans7.co.id&sz=128",
+      "category": "General & Entertainment"
+    },
+    {
+      "id": "biznet-lifestyle-hd",
+      "title": "Biznet Lifestyle",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=biznetnetworks.com&sz=128",
+      "category": "Lifestyle & Culture"
+    }
+  ]
+}

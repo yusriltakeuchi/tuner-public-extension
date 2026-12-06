@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "org.tunerpublic.sports-and-action",
+  "name": "Sports, Motorsport & Action TV",
+  "description": "Free ad-supported & public sports streams spanning football, motorsport, extreme sports, and combat.",
+  "maintainer": "community",
+  "updated_at": "2026-12-06T08:55:00Z",
+  "resolver": {
+    "type": "none"
+  },
+  "streams": [
+    {
+      "id": "fifaplus-global-hd",
+      "title": "FIFA+",
+      "stream_url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=plus.fifa.com&sz=128",
+      "category": "Football"
+    },
+    {
+      "id": "redbull-tv-action",
+      "title": "Red Bull TV",
+      "stream_url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=redbull.com&sz=128",
+      "category": "Action & Extreme"
+    },
+    {
+      "id": "fuel-tv-global-hd",
+      "title": "FUEL TV",
+      "stream_url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=fuel.tv&sz=128",
+      "category": "Action & Extreme"
+    },
+    {
+      "id": "floracing-motorsport-hd",
+      "title": "FloRacing",
+      "stream_url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=floracing.com&sz=128",
+      "category": "Motorsport"
+    },
+    {
+      "id": "pfl-mma-hd",
+      "title": "PFL MMA",
+      "stream_url": "https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=pflmma.com&sz=128",
+      "category": "Combat Sports"
+    },
+    {
+      "id": "glory-kickboxing-hd",
+      "title": "Glory Kickboxing",
+      "stream_url": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://www.google.com/s2/favicons?domain=glorykickboxing.com&sz=128",
+      "category": "Combat Sports"
+    }
+  ]
+}
