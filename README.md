@@ -19,8 +19,7 @@
 
 Every JSON file in this repository uses `"resolver": { "type": "none" }` and imports directly into **Tuner's Home screen** (`static_streams`) with zero external backend server, API key, or login required.
 
-> **Looking for creator platforms (YouTube, Twitch, Kick, TikTok, etc.)?** Those live separately in [`stream-extension`](../stream-extension/README.md).
-> **Want to code your own custom resolver?** Check [`tuner-extension-template`](../tuner-extension-template/README.md).
+> **Want to build your own custom Remote Addon?** Check the open-source [tuner-extension-template](https://github.com/yusriltakeuchi/tuner-extension-template) starter kit.
 
 ---
 
