@@ -10,8 +10,9 @@
 [![Packs: 5 Categories](https://img.shields.io/badge/packs-5%20categories-38BDF8?style=flat-square)](#available-category-packs)
 [![Streams: 33 Live Feeds](https://img.shields.io/badge/streams-33%20verified%20HLS-F59E0B?style=flat-square)](#category-breakdown)
 [![Resolver: Direct (None)](https://img.shields.io/badge/resolver-direct%20HLS-0F172A?style=flat-square)](#how-it-works)
+[![Release: v1.1.1](https://img.shields.io/badge/release-v1.1.1-A3E635?style=flat-square)](https://github.com/yusriltakeuchi/tuner-public-extension/releases/tag/v1.1.1)
 
-[Quick Start](#quick-start) · [Category Packs](#available-category-packs) · [All Categories & Channels](#category-breakdown) · [How It Works](#how-it-works) · [FAQ](#faq)
+[Quick Start](#quick-start) · [Category Packs](#available-category-packs) · [Channel Breakdown](#category-breakdown) · [How It Works](#how-it-works) · [FAQ](#faq)
 
 </div>
 
