@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "org.tunerpublic.world-live-tv",
   "name": "World Live TV Channels",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Free-to-air international live news, finance, and culture television feeds.",
   "maintainer": "community",
   "icon_url": "https://www.google.com/s2/favicons?domain=dw.com&sz=128",
@@ -13,7 +13,7 @@
     "configuration_required": false
   },
   "refresh_interval_hours": 24,
-  "updated_at": "2026-12-07T08:10:00Z",
+  "updated_at": "2026-12-07T08:30:00Z",
   "resolver": {
     "type": "none"
   },
@@ -36,7 +36,7 @@
       "description": "Japan's international public broadcast covering Asia & global affairs in English.",
       "stream_url": "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
       "stream_type": "hls",
-      "icon_url": "https://www.google.com/s2/favicons?domain=nhk.or.jp&sz=128",
+      "icon_url": "https://www.google.com/s2/favicons?domain=nhk.jp&sz=128",
       "category": "World News",
       "country": "JP",
       "language": "en",

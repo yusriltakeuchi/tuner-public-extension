@@ -60,18 +60,19 @@ Covers global 24/7 free-to-air news desks, markets, and international cultural c
 
 ### 2. [`indonesia-tv.json`](indonesia-tv.json) — Indonesia Free-to-Air TV & News
 Curated public Indonesian national, news, finance, and entertainment feeds:
-- **National TV:** TVRI Nasional
-- **Indonesian News:** CNN Indonesia, Metro TV Indonesia
+- **National TV:** TVRI Nasional, TVRI World
+- **Indonesian News:** CNN Indonesia
 - **Business & Finance:** CNBC Indonesia
 - **General & Entertainment:** Trans TV, Trans7
 - **Lifestyle & Culture:** Biznet Lifestyle
 
 ### 3. [`science-and-education.json`](science-and-education.json) — Science, Space & Documentaries
-Official space agency broadcasts, tech newsrooms, nature documentaries, and public education:
-- **Space & Astronomy:** NASA TV Public, NASA Media Channel
-- **Technology & Science:** BFM Tech & Co
+Science documentaries, nature exploration, history, and public education:
+- **Space & Science:** Pluto TV Science
+- **Science & History:** Smithsonian Channel Selects
 - **Science & Documentary:** InWonder Science
 - **Nature & Documentary:** Adventure Earth
+- **Nature & Ecology:** Eko TV
 - **Education:** ARD-alpha Education
 
 ### 4. [`sports-and-action.json`](sports-and-action.json) — Sports, Motorsport & Combat
@@ -84,7 +85,7 @@ Free ad-supported & public sports streams spanning global competitions:
 ### 5. [`music-and-lounge.json`](music-and-lounge.json) — Music TV & Visual Radio
 Non-stop 24/7 music television across genres and live studio video feeds:
 - **Pop & Adult Contemporary:** Deluxe Music
-- **Hip-Hop & Rap:** Deluxe Rap
+- **Pop & Chart Hits:** MTV Biggest Pop
 - **Electronic & Dance:** m2o TV
 - **K-Pop & Asian Pop:** KpopTV Play
 - **Visual Radio & Hits:** Kiss Kiss TV, 7 RadioVisione
@@ -98,8 +99,8 @@ extensions JSON (type: "none") ─▶ Tuner Backend verifies HTTPS + strips unsa
 ```
 
 - **Simple Mode Compatible:** Importing only packs from this repository keeps Tuner's clean 2-tab **Simple Mode** (*Home + Profile*) intact without enabling unused platform resolvers.
-- **Rich Metadata (`v1.1.0`):** Each pack includes `version`, `icon_url`, `tags`, `behavior_hints`, and per-stream `description`, `country`, `language`, and `tags` so Tuner renders richer cards and searchable region/language labels.
-- **Re-sync Safe:** Every entry carries a stable `id` (`nasa-ntv1-public`, `tvri-nasional-hd`, etc.) so tapping **Sync** updates stream URLs cleanly without duplicates.
+- **Rich Metadata (`v1.1.1`):** Each pack includes `version`, `icon_url`, `tags`, `behavior_hints`, and per-stream `description`, `country`, `language`, and `tags` so Tuner renders richer cards and searchable region/language labels.
+- **Re-sync Safe:** Every entry carries a stable `id` (`tvri-nasional-hd`, `pluto-tv-science`, etc.) so tapping **Sync** updates stream URLs cleanly without duplicates.
 - **Account Isolated:** Deleting a repository pack automatically removes its synced entries from your account while keeping your manually added streams safe.
 
 ---

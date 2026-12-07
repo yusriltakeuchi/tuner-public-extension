@@ -2,57 +2,45 @@
   "schema_version": 1,
   "id": "org.tunerpublic.science-and-education",
   "name": "Science, Space & Documentary TV",
-  "version": "1.1.0",
-  "description": "Public space agencies, science documentaries, tech news, and educational television feeds.",
+  "version": "1.1.1",
+  "description": "Science documentaries, astronomy, nature exploration, and public educational television feeds.",
   "maintainer": "community",
-  "icon_url": "https://www.google.com/s2/favicons?domain=nasa.gov&sz=128",
+  "icon_url": "https://www.google.com/s2/favicons?domain=si.edu&sz=128",
   "homepage_url": "https://github.com/yusriltakeuchi/tuner-public-extension",
-  "tags": ["science", "space", "education", "documentary"],
+  "tags": ["science", "nature", "education", "documentary"],
   "behavior_hints": {
     "adult": false,
     "configuration_required": false
   },
   "refresh_interval_hours": 24,
-  "updated_at": "2026-12-07T08:10:00Z",
+  "updated_at": "2026-12-07T08:30:00Z",
   "resolver": {
     "type": "none"
   },
   "streams": [
     {
-      "id": "nasa-ntv1-public",
-      "title": "NASA TV Public",
-      "description": "Live NASA launches, ISS coverage, briefings, and space documentaries.",
-      "stream_url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "id": "pluto-tv-science",
+      "title": "Pluto TV Science",
+      "description": "24/7 science, space exploration, physics, and innovation documentaries.",
+      "stream_url": "https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8",
       "stream_type": "hls",
-      "icon_url": "https://www.google.com/s2/favicons?domain=nasa.gov&sz=128",
-      "category": "Space & Astronomy",
+      "icon_url": "https://www.google.com/s2/favicons?domain=pluto.tv&sz=128",
+      "category": "Space & Science",
       "country": "US",
       "language": "en",
-      "tags": ["space", "astronomy"]
+      "tags": ["science", "space"]
     },
     {
-      "id": "nasa-ntv2-media",
-      "title": "NASA Media Channel",
-      "description": "Second NASA media feed featuring science briefings & raw mission feeds.",
-      "stream_url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
+      "id": "smithsonian-channel-selects",
+      "title": "Smithsonian Channel Selects",
+      "description": "History, aerospace, natural world, and scientific discovery programs.",
+      "stream_url": "https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8",
       "stream_type": "hls",
-      "icon_url": "https://www.google.com/s2/favicons?domain=nasa.gov&sz=128",
-      "category": "Space & Astronomy",
+      "icon_url": "https://www.google.com/s2/favicons?domain=si.edu&sz=128",
+      "category": "Science & History",
       "country": "US",
       "language": "en",
-      "tags": ["space", "science"]
-    },
-    {
-      "id": "bfm-tech-and-co",
-      "title": "BFM Tech & Co",
-      "description": "Continuous coverage of technology, startups, AI, and digital economy.",
-      "stream_url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
-      "stream_type": "hls",
-      "icon_url": "https://www.google.com/s2/favicons?domain=bfmtv.com&sz=128",
-      "category": "Technology & Science",
-      "country": "FR",
-      "language": "fr",
-      "tags": ["tech", "innovation"]
+      "tags": ["science", "history"]
     },
     {
       "id": "inwonder-science-hd",
@@ -77,6 +65,18 @@
       "country": "GB",
       "language": "en",
       "tags": ["nature", "wildlife"]
+    },
+    {
+      "id": "eko-tv-science",
+      "title": "Eko TV",
+      "description": "Ecology, earth environment, sustainability, and science features.",
+      "stream_url": "https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8",
+      "stream_type": "hls",
+      "icon_url": "https://i.imgur.com/WovATGb.png",
+      "category": "Nature & Ecology",
+      "country": "UA",
+      "language": "uk",
+      "tags": ["ecology", "science"]
     },
     {
       "id": "ard-alpha-education",

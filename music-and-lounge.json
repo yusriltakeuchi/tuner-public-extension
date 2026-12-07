@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "org.tunerpublic.music-and-lounge",
   "name": "Music, Lounge & Video Radio TV",
-  "version": "1.1.0",
-  "description": "Free-to-air 24/7 music video television, chillout lounge visuals, hip-hop, electronic, and K-pop feeds.",
+  "version": "1.1.1",
+  "description": "Free-to-air 24/7 music video television, chillout lounge visuals, electronic, pop, and K-pop feeds.",
   "maintainer": "community",
   "icon_url": "https://www.google.com/s2/favicons?domain=deluxemusic.de&sz=128",
   "homepage_url": "https://github.com/yusriltakeuchi/tuner-public-extension",
@@ -13,7 +13,7 @@
     "configuration_required": false
   },
   "refresh_interval_hours": 24,
-  "updated_at": "2026-12-07T08:10:00Z",
+  "updated_at": "2026-12-07T08:30:00Z",
   "resolver": {
     "type": "none"
   },
@@ -31,16 +31,16 @@
       "tags": ["pop", "hits"]
     },
     {
-      "id": "deluxe-rap-tv",
-      "title": "Deluxe Rap",
-      "description": "Non-stop hip-hop, rap, and urban music video broadcasts.",
-      "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8",
+      "id": "mtv-biggest-pop",
+      "title": "MTV Biggest Pop",
+      "description": "24/7 nonstop global chart-topping pop music videos and classics.",
+      "stream_url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8",
       "stream_type": "hls",
-      "icon_url": "https://www.google.com/s2/favicons?domain=deluxemusic.de&sz=128",
-      "category": "Hip-Hop & Rap",
-      "country": "DE",
+      "icon_url": "https://www.google.com/s2/favicons?domain=mtv.com&sz=128",
+      "category": "Pop & Chart Hits",
+      "country": "US",
       "language": "en",
-      "tags": ["hiphop", "rap"]
+      "tags": ["pop", "hits"]
     },
     {
       "id": "kiss-kiss-tv-live",
@@ -84,7 +84,6 @@
       "description": "Continuous upbeat visual radio & international pop rotation.",
       "stream_url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
       "stream_type": "hls",
-      "icon_url": "https://radio7note.com/img/favicon/android-icon-192x192.png",
       "category": "Visual Radio & Hits",
       "country": "IT",
       "language": "it",

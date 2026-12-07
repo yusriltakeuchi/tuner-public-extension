@@ -2,10 +2,10 @@
   "schema_version": 1,
   "id": "org.tunerpublic.indonesia-tv",
   "name": "Indonesia Live TV & News",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Free-to-air Indonesian national broadcasts, business news, and lifestyle television streams.",
   "maintainer": "community",
-  "icon_url": "https://www.google.com/s2/favicons?domain=tvri.go.id&sz=128",
+  "icon_url": "https://www.google.com/s2/favicons?domain=cnnindonesia.com&sz=128",
   "homepage_url": "https://github.com/yusriltakeuchi/tuner-public-extension",
   "tags": ["indonesia", "national-tv", "news", "business"],
   "behavior_hints": {
@@ -13,7 +13,7 @@
     "configuration_required": false
   },
   "refresh_interval_hours": 24,
-  "updated_at": "2026-12-07T08:10:00Z",
+  "updated_at": "2026-12-07T08:30:00Z",
   "resolver": {
     "type": "none"
   },
@@ -24,11 +24,21 @@
       "description": "Siaran nasional Televisi Republik Indonesia.",
       "stream_url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
       "stream_type": "hls",
-      "icon_url": "https://www.google.com/s2/favicons?domain=tvri.go.id&sz=128",
       "category": "National TV",
       "country": "ID",
       "language": "id",
       "tags": ["national", "public-tv"]
+    },
+    {
+      "id": "tvri-world-live",
+      "title": "TVRI World",
+      "description": "Saluran internasional resmi Televisi Republik Indonesia berbahasa Inggris.",
+      "stream_url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+      "stream_type": "hls",
+      "category": "National TV",
+      "country": "ID",
+      "language": "en",
+      "tags": ["national", "english"]
     },
     {
       "id": "cnn-indonesia-live",
@@ -59,18 +69,6 @@
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
       }
-    },
-    {
-      "id": "metro-tv-indonesia-live",
-      "title": "Metro TV Indonesia",
-      "description": "Televisi berita Indonesia dengan fokus isu nasional & analisis.",
-      "stream_url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
-      "stream_type": "hls",
-      "icon_url": "https://www.google.com/s2/favicons?domain=metrotvnews.com&sz=128",
-      "category": "Indonesian News",
-      "country": "ID",
-      "language": "id",
-      "tags": ["news", "talkshow"]
     },
     {
       "id": "trans-tv-hd-live",
