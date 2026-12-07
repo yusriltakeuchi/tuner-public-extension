@@ -98,6 +98,7 @@ extensions JSON (type: "none") ─▶ Tuner Backend verifies HTTPS + strips unsa
 ```
 
 - **Simple Mode Compatible:** Importing only packs from this repository keeps Tuner's clean 2-tab **Simple Mode** (*Home + Profile*) intact without enabling unused platform resolvers.
+- **Rich Metadata (`v1.1.0`):** Each pack includes `version`, `icon_url`, `tags`, `behavior_hints`, and per-stream `description`, `country`, `language`, and `tags` so Tuner renders richer cards and searchable region/language labels.
 - **Re-sync Safe:** Every entry carries a stable `id` (`nasa-ntv1-public`, `tvri-nasional-hd`, etc.) so tapping **Sync** updates stream URLs cleanly without duplicates.
 - **Account Isolated:** Deleting a repository pack automatically removes its synced entries from your account while keeping your manually added streams safe.
 

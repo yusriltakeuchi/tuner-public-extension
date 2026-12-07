@@ -2,9 +2,18 @@
   "schema_version": 1,
   "id": "org.tunerpublic.world-live-tv",
   "name": "World Live TV Channels",
+  "version": "1.1.0",
   "description": "Free-to-air international live news, finance, and culture television feeds.",
   "maintainer": "community",
-  "updated_at": "2026-12-06T08:55:00Z",
+  "icon_url": "https://www.google.com/s2/favicons?domain=dw.com&sz=128",
+  "homepage_url": "https://github.com/yusriltakeuchi/tuner-public-extension",
+  "tags": ["world-tv", "news", "finance", "free-to-air"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
+  "refresh_interval_hours": 24,
+  "updated_at": "2026-12-07T08:10:00Z",
   "resolver": {
     "type": "none"
   },
@@ -12,66 +21,98 @@
     {
       "id": "dw-english-live",
       "title": "DW English",
+      "description": "24/7 international English news & documentaries from Deutsche Welle.",
       "stream_url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=dw.com&sz=128",
-      "category": "World News"
+      "category": "World News",
+      "country": "DE",
+      "language": "en",
+      "tags": ["news", "europe"]
     },
     {
       "id": "nhk-world-japan-live",
       "title": "NHK World-Japan",
+      "description": "Japan's international public broadcast covering Asia & global affairs in English.",
       "stream_url": "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=nhk.or.jp&sz=128",
-      "category": "World News"
+      "category": "World News",
+      "country": "JP",
+      "language": "en",
+      "tags": ["news", "japan", "asia"]
     },
     {
       "id": "cna-asia-live",
       "title": "CNA Asia",
+      "description": "Singapore-based Asian breaking news, business, and current affairs.",
       "stream_url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=128",
-      "category": "World News"
+      "category": "World News",
+      "country": "SG",
+      "language": "en",
+      "tags": ["news", "asia"]
     },
     {
       "id": "france24-english-live",
       "title": "France 24 English",
+      "description": "24-hour international news television network based in Paris.",
       "stream_url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=france24.com&sz=128",
-      "category": "World News"
+      "category": "World News",
+      "country": "FR",
+      "language": "en",
+      "tags": ["news", "europe"]
     },
     {
       "id": "bloomberg-tv-live",
       "title": "Bloomberg TV",
+      "description": "Global financial markets, business reporting, and economic interviews.",
       "stream_url": "https://www.bloomberg.com/media-manifest/streams/us.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
-      "category": "Business & Finance"
+      "category": "Business & Finance",
+      "country": "US",
+      "language": "en",
+      "tags": ["finance", "business"]
     },
     {
       "id": "cbs-news-live",
       "title": "CBS News",
+      "description": "24/7 US & international live streaming news coverage.",
       "stream_url": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=128",
-      "category": "World News"
+      "category": "World News",
+      "country": "US",
+      "language": "en",
+      "tags": ["news", "usa"]
     },
     {
       "id": "arirang-tv-live",
       "title": "Arirang TV",
+      "description": "English-language global Korean news, K-culture, and documentaries.",
       "stream_url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=arirang.com&sz=128",
-      "category": "Culture & News"
+      "category": "Culture & News",
+      "country": "KR",
+      "language": "en",
+      "tags": ["culture", "korea", "asia"]
     },
     {
       "id": "redbull-tv-global-live",
       "title": "Red Bull TV",
+      "description": "Live motorsports, esports, music festivals, and adventure programming.",
       "stream_url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=redbull.com&sz=128",
-      "category": "Sports & Culture"
+      "category": "Sports & Culture",
+      "country": "AT",
+      "language": "en",
+      "tags": ["sports", "culture"]
     }
   ]
 }

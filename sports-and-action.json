@@ -2,9 +2,18 @@
   "schema_version": 1,
   "id": "org.tunerpublic.sports-and-action",
   "name": "Sports, Motorsport & Action TV",
+  "version": "1.1.0",
   "description": "Free ad-supported & public sports streams spanning football, motorsport, extreme sports, and combat.",
   "maintainer": "community",
-  "updated_at": "2026-12-06T08:55:00Z",
+  "icon_url": "https://www.google.com/s2/favicons?domain=plus.fifa.com&sz=128",
+  "homepage_url": "https://github.com/yusriltakeuchi/tuner-public-extension",
+  "tags": ["sports", "football", "motorsport", "combat"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
+  "refresh_interval_hours": 24,
+  "updated_at": "2026-12-07T08:10:00Z",
   "resolver": {
     "type": "none"
   },
@@ -12,50 +21,74 @@
     {
       "id": "fifaplus-global-hd",
       "title": "FIFA+",
+      "description": "Official FIFA football highlights, classic matches, and tournament archives.",
       "stream_url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=plus.fifa.com&sz=128",
-      "category": "Football"
+      "category": "Football",
+      "country": "CH",
+      "language": "en",
+      "tags": ["football", "soccer"]
     },
     {
       "id": "redbull-tv-action",
       "title": "Red Bull TV",
+      "description": "Global action sports events, MTB, surfing, rally, and esports.",
       "stream_url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=redbull.com&sz=128",
-      "category": "Action & Extreme"
+      "category": "Action & Extreme",
+      "country": "AT",
+      "language": "en",
+      "tags": ["extreme", "action"]
     },
     {
       "id": "fuel-tv-global-hd",
       "title": "FUEL TV",
+      "description": "24/7 skateboarding, snowboarding, surfing, BMX, and action culture.",
       "stream_url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=fuel.tv&sz=128",
-      "category": "Action & Extreme"
+      "category": "Action & Extreme",
+      "country": "PT",
+      "language": "en",
+      "tags": ["skate", "surf", "bmx"]
     },
     {
       "id": "floracing-motorsport-hd",
       "title": "FloRacing",
+      "description": "Dirt track, drag racing, sprint cars, and short-track motorsport.",
       "stream_url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=floracing.com&sz=128",
-      "category": "Motorsport"
+      "category": "Motorsport",
+      "country": "US",
+      "language": "en",
+      "tags": ["racing", "motorsport"]
     },
     {
       "id": "pfl-mma-hd",
       "title": "PFL MMA",
+      "description": "Professional Fighters League MMA events, weigh-ins, and archived bouts.",
       "stream_url": "https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=pflmma.com&sz=128",
-      "category": "Combat Sports"
+      "category": "Combat Sports",
+      "country": "US",
+      "language": "en",
+      "tags": ["mma", "combat"]
     },
     {
       "id": "glory-kickboxing-hd",
       "title": "Glory Kickboxing",
+      "description": "International kickboxing fight nights, championship replays, and profiles.",
       "stream_url": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=glorykickboxing.com&sz=128",
-      "category": "Combat Sports"
+      "category": "Combat Sports",
+      "country": "NL",
+      "language": "en",
+      "tags": ["kickboxing", "combat"]
     }
   ]
 }

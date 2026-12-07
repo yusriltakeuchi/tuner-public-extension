@@ -2,9 +2,18 @@
   "schema_version": 1,
   "id": "org.tunerpublic.music-and-lounge",
   "name": "Music, Lounge & Video Radio TV",
+  "version": "1.1.0",
   "description": "Free-to-air 24/7 music video television, chillout lounge visuals, hip-hop, electronic, and K-pop feeds.",
   "maintainer": "community",
-  "updated_at": "2026-12-06T08:55:00Z",
+  "icon_url": "https://www.google.com/s2/favicons?domain=deluxemusic.de&sz=128",
+  "homepage_url": "https://github.com/yusriltakeuchi/tuner-public-extension",
+  "tags": ["music", "radio", "electronic", "kpop"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
+  "refresh_interval_hours": 24,
+  "updated_at": "2026-12-07T08:10:00Z",
   "resolver": {
     "type": "none"
   },
@@ -12,50 +21,74 @@
     {
       "id": "deluxe-music-tv",
       "title": "Deluxe Music",
+      "description": "24/7 curated pop, adult contemporary, and classic hits music television.",
       "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=deluxemusic.de&sz=128",
-      "category": "Pop & Adult Contemporary"
+      "category": "Pop & Adult Contemporary",
+      "country": "DE",
+      "language": "en",
+      "tags": ["pop", "hits"]
     },
     {
       "id": "deluxe-rap-tv",
       "title": "Deluxe Rap",
+      "description": "Non-stop hip-hop, rap, and urban music video broadcasts.",
       "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=deluxemusic.de&sz=128",
-      "category": "Hip-Hop & Rap"
+      "category": "Hip-Hop & Rap",
+      "country": "DE",
+      "language": "en",
+      "tags": ["hiphop", "rap"]
     },
     {
       "id": "kiss-kiss-tv-live",
       "title": "Kiss Kiss TV",
+      "description": "Italian visual radio mixing chart hits, live studio hosts, and music videos.",
       "stream_url": "https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=kisskiss.it&sz=128",
-      "category": "Visual Radio & Hits"
+      "category": "Visual Radio & Hits",
+      "country": "IT",
+      "language": "it",
+      "tags": ["radio", "pop"]
     },
     {
       "id": "m2o-tv-electronic",
       "title": "m2o TV",
+      "description": "Dance, club, house, and electronic DJ sets television stream.",
       "stream_url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=m2o.it&sz=128",
-      "category": "Electronic & Dance"
+      "category": "Electronic & Dance",
+      "country": "IT",
+      "language": "it",
+      "tags": ["electronic", "dance"]
     },
     {
       "id": "kpoptv-play-live",
       "title": "KpopTV Play",
+      "description": "24/7 K-pop music videos, performances, and Asian pop stages.",
       "stream_url": "https://live.kpoptv.top/cdn/index.m3u8",
       "stream_type": "hls",
       "icon_url": "https://i.imgur.com/Tf0vweF.png",
-      "category": "K-Pop & Asian Pop"
+      "category": "K-Pop & Asian Pop",
+      "country": "KR",
+      "language": "ko",
+      "tags": ["kpop", "asian-pop"]
     },
     {
       "id": "radiovisione-7-hd",
       "title": "7 RadioVisione",
+      "description": "Continuous upbeat visual radio & international pop rotation.",
       "stream_url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://radio7note.com/img/favicon/android-icon-192x192.png",
-      "category": "Visual Radio & Hits"
+      "category": "Visual Radio & Hits",
+      "country": "IT",
+      "language": "it",
+      "tags": ["radio", "hits"]
     }
   ]
 }

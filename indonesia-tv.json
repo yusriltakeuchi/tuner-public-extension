@@ -2,9 +2,18 @@
   "schema_version": 1,
   "id": "org.tunerpublic.indonesia-tv",
   "name": "Indonesia Live TV & News",
+  "version": "1.1.0",
   "description": "Free-to-air Indonesian national broadcasts, business news, and lifestyle television streams.",
   "maintainer": "community",
-  "updated_at": "2026-12-06T08:55:00Z",
+  "icon_url": "https://www.google.com/s2/favicons?domain=tvri.go.id&sz=128",
+  "homepage_url": "https://github.com/yusriltakeuchi/tuner-public-extension",
+  "tags": ["indonesia", "national-tv", "news", "business"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
+  "refresh_interval_hours": 24,
+  "updated_at": "2026-12-07T08:10:00Z",
   "resolver": {
     "type": "none"
   },
@@ -12,18 +21,26 @@
     {
       "id": "tvri-nasional-hd",
       "title": "TVRI Nasional",
+      "description": "Siaran nasional Televisi Republik Indonesia.",
       "stream_url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=tvri.go.id&sz=128",
-      "category": "National TV"
+      "category": "National TV",
+      "country": "ID",
+      "language": "id",
+      "tags": ["national", "public-tv"]
     },
     {
       "id": "cnn-indonesia-live",
       "title": "CNN Indonesia",
+      "description": "Saluran berita 24 jam nasional dan internasional berbahasa Indonesia.",
       "stream_url": "https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=cnnindonesia.com&sz=128",
       "category": "Indonesian News",
+      "country": "ID",
+      "language": "id",
+      "tags": ["news", "breaking"],
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
       }
@@ -31,10 +48,14 @@
     {
       "id": "cnbc-indonesia-live",
       "title": "CNBC Indonesia",
+      "description": "Berita ekonomi, pasar modal, bisnis, dan finansial Indonesia.",
       "stream_url": "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=cnbcindonesia.com&sz=128",
       "category": "Business & Finance",
+      "country": "ID",
+      "language": "id",
+      "tags": ["business", "finance"],
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
       }
@@ -42,34 +63,50 @@
     {
       "id": "metro-tv-indonesia-live",
       "title": "Metro TV Indonesia",
+      "description": "Televisi berita Indonesia dengan fokus isu nasional & analisis.",
       "stream_url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=metrotvnews.com&sz=128",
-      "category": "Indonesian News"
+      "category": "Indonesian News",
+      "country": "ID",
+      "language": "id",
+      "tags": ["news", "talkshow"]
     },
     {
       "id": "trans-tv-hd-live",
       "title": "Trans TV",
+      "description": "Hiburan umum, berita ringan, dan program keluarga nasional.",
       "stream_url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=transtv.co.id&sz=128",
-      "category": "General & Entertainment"
+      "category": "General & Entertainment",
+      "country": "ID",
+      "language": "id",
+      "tags": ["entertainment", "general"]
     },
     {
       "id": "trans7-hd-live",
       "title": "Trans7",
+      "description": "Program dokumenter, komedi, olahraga, dan gaya hidup.",
       "stream_url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=trans7.co.id&sz=128",
-      "category": "General & Entertainment"
+      "category": "General & Entertainment",
+      "country": "ID",
+      "language": "id",
+      "tags": ["entertainment", "lifestyle"]
     },
     {
       "id": "biznet-lifestyle-hd",
       "title": "Biznet Lifestyle",
+      "description": "Saluran gaya hidup, kuliner, wisata, dan budaya modern.",
       "stream_url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
       "stream_type": "hls",
       "icon_url": "https://www.google.com/s2/favicons?domain=biznetnetworks.com&sz=128",
-      "category": "Lifestyle & Culture"
+      "category": "Lifestyle & Culture",
+      "country": "ID",
+      "language": "id",
+      "tags": ["lifestyle", "culture"]
     }
   ]
 }
